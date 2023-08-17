@@ -45,7 +45,11 @@ Varsinaisesta kotiautomaatiosta huolehditaan Raspberry Pi- mikro-ohjaimen avulla
 6. Sovelluksen kohderyhmään kuuluvat eri ikäiset käyttäjät. Sitä ei ole lähtökohtaisesti suunniteltu diginatiiveille, vaan oletetaan, että käyttäjät eivät esim. tunne älylaitteissa käytettäviä eleitä. Niille voidaan rakentaa tuki, mutta sovellusta on voitava käyttää myös pelkkien
 painikkeiden avulla.
 
+# Resursseja
 
-
-
-
+| Linkki| Sisältö|
+| ---- | ----|
+| https://www.figma.com | Figma web-luonnosten ja prototyyppien tekemiseen tarkoitettu työkalu | 
+| https://peda.net/alueet/paijathame/svl/tm/materiaalipankki2/ilmaiset-kuvapankit | Linkkejä ilmaisiin kuvapankkeihin |
+| https://pixabay.com/fi/ | Pixabay kuvapankki |
+| https://www.pexels.com/fi-fi/ | Pexels kuvapankki |
