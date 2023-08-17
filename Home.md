@@ -19,6 +19,33 @@ internetin tietolähteisiin.
 | https://www.w3schools.com/nodejs/nodejs_events.asp | Event Loop harjoituksia |
 
 
+## Tietokantapelvelin
+Asiakas käyttää ennestään PostgreSQL-palvelinta, joten sovelluksen tietokannaksi tulee PostgreSQL 14. 
+
+| Linkki | Sisältö |
+| ----| ----|
+
+## Välityspalvelin
+Asiakkaalla on käytössä Linux-pohjainen NGINX-palvelin, joka toimii reverse proxy -tilassa ja välittää varsinaisen web-palvelimen tiedot
+asiakasohjelmistolle.
+
+| Linkki | Sisältö |
+| ----| ----|
+
+
+# Asiakasvaatimukset
+Asiakas haluaa, että sovelluksella on seuraavat perusominaisuudet:
+1. Sovellusta voidaan käyttää erilaisilla laitteilla. Sää- ja sähkön hintatietoja tutkitaan useimmin älypuhelimen näytöltä. Myöhemmin
+on tarkoitus lanseerata tabletilta käytettävä älykotisovellus. Satunnaisesti sovellusta käytetään myös tietokoneella.
+Varsinaisesta kotiautomaatiosta huolehditaan Raspberry Pi- mikro-ohjaimen avulla. 
+2. Sovelluksen pitää näyttää sähkön hinta seuraavalle 24 h jaksolle. Tiedot julkaistaan päivittäin klo 12.00
+3. Sovelluksen pitää näyttää paikkakunnan sääennuste seuraavalle 5:lle vuorokaudelle.
+4. Käyttäjän on voitava määritellä itse sähkönhinnan "kipuraja", jonka ylimenevien tuntien pitää erottua selkeästi 
+5. Sovelluksen pitää kerätä historiatiedot lämpötilasta, tuulesta ja sähkön tuntihinnasta ja niitä pitää voida selata.
+6. Sovelluksen kohderyhmään kuuluvat eri ikäiset käyttäjät. Sitä ei ole lähtökohtaisesti suunniteltu diginatiiveille, vaan oletetaan, että käyttäjät eivät esim. tunne älylaitteissa käytettäviä eleitä. Niille voidaan rakentaa tuki, mutta sovellusta on voitava käyttää myös pelkkien
+painikkeiden avulla.
+
+
 
 
 
