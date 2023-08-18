@@ -53,3 +53,7 @@ painikkeiden avulla.
 | https://peda.net/alueet/paijathame/svl/tm/materiaalipankki2/ilmaiset-kuvapankit | Linkkejä ilmaisiin kuvapankkeihin |
 | https://pixabay.com/fi/ | Pixabay kuvapankki |
 | https://www.pexels.com/fi-fi/ | Pexels kuvapankki |
+
+| Linkki | Sisältö |
+| ---- | ---- |
+| https://api.porssisahko.net/v1/latest-prices.json | Uusimmaat hinnat |
