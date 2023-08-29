@@ -56,4 +56,4 @@ painikkeiden avulla.
 
 | Linkki | Sisältö |
 | ---- | ---- |
-| https://api.porssisahko.net/v1/latest-prices.json | Uusimmaat hinnat |
+| https://api.porssisahko.net/v1/latest-prices.json | Uusimmat hinnat |
