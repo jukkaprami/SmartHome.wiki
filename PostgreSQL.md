@@ -24,3 +24,5 @@ Locale | Finland - Finnish
 |pgAdmin4 Installation Directory: | C:\Program Files\PostgreSQL\15\pgAdmin 4
 |Stack Builder Installation Directory: | C:\Program Files\PostgreSQL\15
 |Installation Log: | C:\Users\jukka\AppData\Local\Temp\install-postgresql.log
+
+![](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/2rbUnxUMSM.png)
