@@ -26,3 +26,15 @@ Locale | Finland - Finnish
 |Installation Log: | C:\Users\jukka\AppData\Local\Temp\install-postgresql.log
 
 ![](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/2rbUnxUMSM.png)
+
+## Suojausmuutokset
+Windows-palomuuriin luotiin sääntö, joka sallii TCP-liikenteen porttiin 5432. Se tallennettiin nimellä PostgreSQL sisään tulevan liikenteen sääntöihin (Inbound rules).
+
+Paikallisen lähiverkon (192.168.196.x) koneiden liikennöinti sallittiin lisäämällä ´pg_hba.conf´ -tiedostoon seuraava asetus:
+
+´´´shell
+# Allow connections from local network
+
+| asetus | arvo |
+| ---- |----| ---- | ---- |
+host| all | all | 192.168.196.0/24|
