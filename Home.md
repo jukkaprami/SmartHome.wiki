@@ -57,3 +57,8 @@ painikkeiden avulla.
 | Linkki | Sisältö |
 | ---- | ---- |
 | https://api.porssisahko.net/v1/latest-prices.json | Uusimmat hinnat |
+
+
+### Sovelluksen toiminta periaate
+
+![](https://github.com/jukkaprami/SmartHome/blob/main/sovelluksen%20toiminta%20periaate.png)
