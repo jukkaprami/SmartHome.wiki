@@ -62,3 +62,9 @@ painikkeiden avulla.
 ## Sovelluksen toiminta periaate
 
 ![](https://github.com/jukkaprami/SmartHome/blob/main/sovelluksen%20toiminta%20periaate.png)
+
+## Datan valmistelu
+
+Joskus joudutaan muokkaamaan dataa sopivaan muotoon, jotta se voidaan järkevästi tallentaa tietokantaan. Eräs yleisimmistä muodoista on **CSV** (Comma Separated Values). Ongelmana tässä tiedostomuodossa on eri maissa käytössä olevat desimaalierottimet. Suomessa ja Brasiliassa käytetään desimaalipilkkua, jolloin sarakkeiden välisenä erottimena ei voida käyttää pilkkua `,`, vaan tilalla on puolipiste `;`. SQL-kielessä taas käytetään desimaalierottimena pistettä. Tästä syystä joudutaan usein tekemään korvauksia, joiden suorittamiseen Excel tai muu taulukkolaskentasovellus on erinomainen työkalu. Lisäksi saatetaan joutua muokkaamaan päivämäärä- ja kellonaikamuotoja. Suomessa käytetään tuntien, minuuttien ja sekuntinen välillä pistettä `.` ja useimmissa muissa maissa kaksoispistettä `:`. Seuraavassa Excel-ohjelmassa tehtyjä muunnoksia:
+
+[csv tiedosto joka muuttettu ensin Excelillä ja sitten vielä muokattu notepadilla](https://github.com/jukkaprami/SmartHome/blob/main/HinnatPisteell%C3%A4ilman.txt)
