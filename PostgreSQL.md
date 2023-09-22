@@ -38,3 +38,5 @@ Paikallisen lähiverkon (192.168.196.x) koneiden liikennöinti sallittiin lisä�
 | asetus | arvo |
 | ---- |----| ---- | ---- |
 host| all | all | 192.168.196.0/24|
+
+[lisää PostgreSQL ohjeita](https://github.com/MikaVainio/PostgreSQL-WEB-API)
