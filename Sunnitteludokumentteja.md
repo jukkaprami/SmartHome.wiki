@@ -41,7 +41,6 @@ Tämän sivun data saadaan samasta lähteestä ja lähes samalla funktiolla kuin
 Kyselyn tulosjoukkoon otetaan mukaan aikaleima ja luetaan kaikki rivit ja renderöidään ne html-taulukoksi.
 
 
-![kuva](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/hourly_prices.png)
 
 
 
