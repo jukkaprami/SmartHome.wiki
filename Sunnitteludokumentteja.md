@@ -9,7 +9,7 @@ Kotisivun `index.handlebars` dynaaminen data tuotetaan alla olevan kaavion mukai
 
 ![](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/index_app_db.png)
 
-Kotisivun renderöintiin tarvittavan datan hakemisessa tarvittava SQL-lause on määritelty tiedostossa `getPriceData.js`
+Kotisivun renderöintiin tarvittavan datan hakemisessa tarvittava SQL-lause on määritelty tiedostossa `getHomePriceData.js`
 
 Kotisivun dynaaminen data renderöidään `app.js`tiedostossa seuraavasti:
 
