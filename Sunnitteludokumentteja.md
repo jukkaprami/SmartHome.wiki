@@ -9,6 +9,7 @@ Kotisivun `index.handlebars` dynaaminen data tuotetaan alla olevan kaavion mukai
 
 ![](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/index_app_db.png)
 
+
 Kotisivun renderöintiin tarvittavan datan hakemisessa tarvittava SQL-lause on määritelty tiedostossa `getHomePriceData.js`
 
 Kotisivun dynaaminen data renderöidään `app.js`tiedostossa seuraavasti:
@@ -33,5 +34,15 @@ app.get('/', (req, res) => {
     res.render('index', homePageData)
 
     }) 
+
+## Sähkön hinta tunneittain -sivu
+Tämän sivun data saadaan samasta lähteestä ja lähes samalla funktiolla kuin kotisivunkin data
+
+Kyselyn tulosjoukkoon otetaan mukaan aikaleima ja luetaan kaikki rivit ja renderöidään ne html-taulukoksi.
+
+![](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/hourly_prices.png)
+
+
+
 
 
