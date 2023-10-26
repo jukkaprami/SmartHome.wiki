@@ -1,7 +1,7 @@
 # Sivujen dynaaminen data
 
 Eri sivujen dynaaminen data luodaan `app.js`-tiedsoton reikityslohkoissa. Tietojen hakemiseen on luoto erilliset moduulit, jotta työt voidaan jakaa
-useamman sovelluskehittäjän kesken siten, että kukin koodaa omaa tiedostoaan. Tällöin vältytään yhdistämisvirheiltä (merge conflict). Seuraavissa kaavioissa on kuvattu, mitä tiedsotoja, handlebars-paikkamerkkejä ja näkymiä tai tauluja tietojen tuottamiseen tarvitaan.
+useamman sovelluskehittäjän kesken siten, että kukin koodaa omaa tiedostoaan. Tällöin vältytään yhdistämisvirheiltä (merge conflict). Seuraavissa kaavioissa on kuvattu, mitä tiedostoja, handlebars-paikkamerkkejä ja näkymiä tai tauluja tietojen tuottamiseen tarvitaan.
 
 ## Kotisivu
 
