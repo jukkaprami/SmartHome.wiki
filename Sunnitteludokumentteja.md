@@ -35,13 +35,16 @@ app.get('/', (req, res) => {
 
     }) 
 
+````
+
 ## Sähkön hinta tunneittain -sivu
+
 Tämän sivun data saadaan samasta lähteestä ja lähes samalla funktiolla kuin kotisivunkin data
 
 Kyselyn tulosjoukkoon otetaan mukaan aikaleima ja luetaan kaikki rivit ja renderöidään ne html-taulukoksi.
 
 
-
+![](https://github.com/jukkaprami/SmartHome/blob/main/docs/pictures/hourly_prices.png)
 
 
 
